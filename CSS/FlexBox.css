@@ -1,0 +1,41 @@
+html{
+    box-sizing: border-box;
+}
+
+*, *::before, *::after{
+    box-sizing: inherit;
+}
+
+#parent{
+    /* flex-container */
+    border: solid red 10px;
+    display: flex;
+    height: 500px;
+    /* flex-direction: row;
+    flex-wrap: wrap; */
+    flex-flow: row wrap;
+    justify-content: start;/*to arrange elements on main axis*/
+    align-items: center;/*to arrange elements on cross axis*/
+    align-content: space-between;/*to arrange elements on cross axis*/ 
+    
+
+}
+
+#parent div{
+    /* flex-item  */
+    border: solid blue 2px;
+    padding: 20px;
+    background-color: antiquewhite;
+    min-width: 100px;
+    /* max-width: 200px; */
+    /* min-height: 100px; */
+    max-height: 100px;
+    
+}
+
+#child1{
+    /* flex-basis: 100%;
+ */
+flex-grow: 1;
+
+}

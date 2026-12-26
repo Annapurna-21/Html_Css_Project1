@@ -1,0 +1,30 @@
+html{
+    /* unless changed , every element has box-sizing as border box */
+    box-sizing: border-box;
+}
+*,*:before,*:after{
+    /* we allow the child to follow the parent box-sizing  */
+    box-sizing: inherit;
+}
+#demo{
+    width: 200px ;
+    border: solid red 5px  ;
+    /* border-style: solid; 
+    border-width: 5px;
+    border-color:red; */
+    padding: 10px ;
+    margin-bottom: 10px;
+   
+}
+#demo1{
+    width: 200px ;
+    border: solid red 5px  ;
+    /* padding: 10px ; */
+     box-sizing: content-box;
+}
+
+#demo2{
+    width:150px;
+    border: solid blue 15px  ;
+   
+}

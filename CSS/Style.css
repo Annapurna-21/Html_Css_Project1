@@ -1,0 +1,43 @@
+*{
+    /* background-color: floralwhite; */
+    /* This is a universal selector whatever you will write here is applied to everything.  */
+}
+
+body{
+     background-color: rgb(250, 242, 226);
+}
+
+header{
+    background-color: rgb(148, 164, 164);
+}
+
+.mid_text{
+    font-weight: bolder;
+    font-size: medium;
+}
+
+#head_text{
+    text-decoration-line:underline;
+    text-decoration-style: solid;
+}
+
+div ~ h4{
+    color: rgb(42, 22, 8);
+}
+
+a:hover{
+    text-decoration: none;
+}
+
+/* div ::before{
+    content: '...';
+} */
+
+/* div :first-child{
+    background-color: aquamarine;
+} */
+
+/* li:nth-child(n){
+    border: 2px solid orange;
+} */
+

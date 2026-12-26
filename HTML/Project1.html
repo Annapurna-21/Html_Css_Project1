@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Student Registraion Form</h1>
+     <table align="center" cellpadding="10px">
+        <tr>
+            <td><label for="firstname">First Name:</label>
+            </td>
+            <td><input type="text" name="firstname" placeholder="First name" id="firstname"></td>
+        </tr>
+        <tr>
+            <td><label for="lastname">Last Name:</label>
+            </td>
+            <td><input type="text" name="fastname" placeholder="Last name" id="lastname"></td>
+        </tr>
+        <tr>
+            <td><label for="email">Email Id:</label>
+            </td>
+            <td><input type="email" name="email" placeholder="Email" id="email"></td>
+        </tr>
+        <tr><td>
+            <label for="dob">Date Of Birth:</label></td>
+           <td> <input type="date" name="dob"  id="dob" placeholder="DOB">
+        </td></tr>
+        <tr>
+            <td> <label for="number">Mobile Number:</label></td>
+            <td><input type="number" name="number" id="number" maxlength="10"></td>
+        </tr>
+        <tr>
+            <td>Gender:</td>
+            <td>
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="female">Female</label>
+                <input type="radio" name="gender" id="female" value="female">
+                <label for="others">Others</label>
+                <input type="radio" name="gender" id="others" value="others">
+            </td>
+        </tr>
+        <tr>
+            <td><label for="address">Address:</label></td>
+            <td><textarea name="address" id="address" cols="20" rows="10"></textarea></td>
+        </tr>
+        <tr>
+            <td><label for="pincode">Pincode:</label></td>
+            <td><input type="number" name="pincode" id="pincode" maxlength="6"></td>
+        </tr>
+        <tr>
+            <td><label for="country">Country:</label></td>
+            <td><input type="text" name="country" id="country" value="India"></td>
+        </tr>
+        <tr>
+            <td>
+                Hobbies:
+            </td>
+            <td>
+                <label for="singing">Singing</label>
+                <input type="checkbox" name="" id="singing" value="singing">
+                <label for="dancing">Dancing</label>
+                <input type="checkbox" name="" id="dancing" value="dancing">
+                <label for="reading">Reading</label>
+                <input type="checkbox" name="" id="reading" value="reading">
+                <label for="sketching">Sketching</label>
+                <input type="checkbox" name="" id="sketching" value="sketching">
+                <label for="others">Others</label>
+                <input type="checkbox" name="" id="others" value="others">
+            </td>
+        </tr>
+        <tr>
+            <td>Qualification:</td>
+            <td>
+                <table cellpadding="10px">
+                    <thead>
+                       <th>Please add your data....</th>
+                    </thead>
+                    <tbody>
+                        <tr >
+                            <td align="center">S.No.</td>
+                            <td align="center">Examination</td>
+                            <td align="center">Board/University</td>
+                            <td align="center">Percentage/CGPA</td>
+                            <td align="center">Year Of Passing</td>
+                        </tr>
+                        <tr>
+                            <td align="center">1.</td>
+                            <td align="center">Class X</td>
+                            <td align="center"><input type="text" placeholder="Board/University"></td>
+                            <td align="center"><input type="number" placeholder="Percentage"></td>
+                            <td align="center"><input type="number" placeholder="Year"></td>
+                        </tr>
+                        <tr>
+                            <td align="center">2.</td>
+                            <td align="center">Class XII</td>
+                            <td align="center"><input type="text" placeholder="Board/University"></td>
+                            <td align="center"><input type="number" placeholder="Percentage"></td>
+                            <td align="center"><input type="number" placeholder="Year"></td>
+                        </tr>
+                        <tr>
+                            <td align="center">3.</td>
+                            <td align="center">Graduation</td>
+                            <td align="center"><input type="text" placeholder="Board/University"></td>
+                            <td align="center"><input type="number" placeholder="Percentage"></td>
+                            <td align="center"><input type="number" placeholder="Year"></td>
+                        </tr>
+                         </tbody>
+                </table>
+            </td>
+        </tr>
+                        <tr>
+                            <td>Branch:</td>
+                            <td >
+                                <label for="branch"></label>
+                                <select name="branch" id="branch">
+                                    <option value="">--please select a branch</option>
+                                    <option value="cse">CSE</option>
+                                    <option value="iot">IOT</option>
+                                    <option value="ece">ECE</option>
+                                    <option value="ce">CE</option>
+                                    <option value="me">ME</option>
+                                </select>
+                            </td>
+                        </tr>
+           <tr>
+            <td>
+                <input type="button" value="Submit"></td>
+                <td><input type="button" value="Reset">
+            </td>
+           </tr>
+
+     </table>
+</body>
+</html>
